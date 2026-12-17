@@ -74,13 +74,28 @@ Most of my time goes into making systems reliable: moving models out of notebook
 
 </td>
 </tr>
-</table>
 
+<tr>
+<td width="50%" valign="top">
+
+<h4><a href="https://github.com/DotBion/abw-connect">ABW AWS RAG Chat</a></h4>
+
+<p>Browser-based 3D stunt-driving game.</p>
+
+<ul>
+<li>Three.js + TypeScript</li>
+<li>Custom vehicle physics</li>
+<li>Rocket thrusters + aerial stunts</li>
+</ul>
+
+</td>
+</tr>
+
+</table>
 ---
 
-### Beat me at (if you can)
-
-🏸 Badminton · 🏊 Swimming
+### Serotonin Rush
+ Running · Swimming
 
 ---
 
