@@ -60,9 +60,9 @@ Most of my time goes into making systems reliable: moving models out of notebook
 <tr>
 <td width="50%" valign="top">
 
-<h4><a href="https://roadster-dash.vercel.app/">Roadster: The Ramp ↗</a></h4>
+<h4><a href="https://github.com/DotBion/roadster-dash">Roadster: The Ramp ↗</a></h4>
+<p><a href="https://roadster-dash.vercel.app/">Live demo ↗</a></p>
 <p>Browser-based 3D stunt-driving game.</p>
-
 <ul>
 <li>Three.js + TypeScript</li>
 <li>Custom vehicle physics</li>
