@@ -9,7 +9,7 @@ Machine Learning Engineer · GenAI Systems · MLOps · Software Development · A
 
 I build machine learning systems that turn messy, real-world data into decisions people can act on.
 
-My work focuses on LLM-driven systems, agentic workflows, and production ML designing models that don’t just predict, but operate in real environments.
+My work focuses on LLM-driven systems, agentic workflows, and production ML: designing models that don’t just predict, but operate in real environments.
 
 Most of my time goes into making systems reliable: moving models out of notebooks, integrating them with data pipelines, and ensuring they behave under real-world constraints.
 
@@ -32,7 +32,7 @@ Most of my time goes into making systems reliable: moving models out of notebook
 
 <table>
 <tr>
-<td width="50%" valign="top" style="padding:16px;">
+<td width="50%" valign="top">
 
 <h4><a href="https://github.com/DotBion/fluffy-fishsticks">FinPulse ↗</a></h4>
 <p>Production MLOps pipeline.</p>
@@ -44,11 +44,9 @@ Most of my time goes into making systems reliable: moving models out of notebook
 </ul>
 
 </td>
+<td width="50%" valign="top">
 
-<td width="50%" valign="top" style="padding:16px;">
-
-<h4><a href="https://github.com/DotBion/Heptagraph_Tandon"> iSummarize ↗</a></h4>
-
+<h4><a href="https://github.com/DotBion/Heptagraph_Tandon">iSummarize ↗</a></h4>
 <p>Audio → structured insights pipeline.</p>
 
 <ul>
@@ -63,7 +61,6 @@ Most of my time goes into making systems reliable: moving models out of notebook
 <td width="50%" valign="top">
 
 <h4><a href="https://roadster-dash.vercel.app/">Roadster: The Ramp ↗</a></h4>
-
 <p>Browser-based 3D stunt-driving game.</p>
 
 <ul>
@@ -73,33 +70,29 @@ Most of my time goes into making systems reliable: moving models out of notebook
 </ul>
 
 </td>
-</tr>
-
-<tr>
 <td width="50%" valign="top">
 
-<h4><a href="https://github.com/DotBion/abw-connect">ABW AWS RAG Chat</a></h4>
-
-<p>Browser-based 3D stunt-driving game.</p>
+<h4><a href="https://github.com/DotBion/abw-connect">Builder Compass ↗</a></h4>
+<p>Production RAG assistant for AWS re:Invent grantees, with grounded, cited answers.</p>
 
 <ul>
-<li>Three.js + TypeScript</li>
-<li>Custom vehicle physics</li>
-<li>Rocket thrusters + aerial stunts</li>
+<li>Bedrock Knowledge Bases + Titan v2 embeddings + S3 Vectors</li>
+<li>Amazon Nova Lite + LLM verification layer against hallucinations</li>
+<li>Automated RAG eval suite + 220 tests</li>
+<li>FastAPI on Lambda + API Gateway + DynamoDB</li>
+<li>Next.js 14 on Amplify Hosting</li>
+<li>Terraform IaC + GitHub Actions CI/CD with OIDC, gated staging and prod</li>
 </ul>
 
 </td>
 </tr>
-
 </table>
+
 ---
 
 ### Serotonin Rush
- Running · Swimming
+Running · Swimming
 
 ---
-
-
-
 
 ![Profile views](https://hits.sh/github.com/DotBion.svg?style=flat-square&label=Profile%20views&extraCount=392&color=007ec6)
