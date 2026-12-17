@@ -73,6 +73,7 @@ Most of my time goes into making systems reliable: moving models out of notebook
 <td width="50%" valign="top">
 
 <h4><a href="https://github.com/DotBion/abw-connect">Builder Compass ↗</a></h4>
+<p><a href="https://main.d3k05uti80rs3c.amplifyapp.com/ask/">Live demo ↗</a></p>
 <p>Production RAG assistant for AWS re:Invent grantees, with grounded, cited answers.</p>
 
 <ul>
